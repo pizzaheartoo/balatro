@@ -1,0 +1,5 @@
+{
+  "name": "Web Balatro",
+  "description": "A web-based roguelike poker game inspired by Balatro.",
+  "requestFramePermissions": []
+}
